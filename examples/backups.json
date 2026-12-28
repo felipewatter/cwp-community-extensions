@@ -1,0 +1,18 @@
+{
+  "data": {
+    "server_backup": {
+      "enabled": true,
+      "remote": false,
+      "copies": [
+        {"period": "daily", "files": true, "databases": [
+          {"database": "abcdefgh_shop", "size_bytes": 2048},
+          {"database": "abcdefghi_blog", "size_bytes": 512}
+        ]},
+        {"period": "weekly", "files": true, "databases": [
+          {"database": "abcdefgh_shop", "size_bytes": 2048},
+          {"database": "abcdefgh_blog", "size_bytes": 512}
+        ]}
+      ]
+    }
+  }
+}

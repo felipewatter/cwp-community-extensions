@@ -1,0 +1,2 @@
+{"queue_name":"deferred","arrival_time":1700000000,"recipients":[{"address":"one@example.org","delay_reason":"connection timed out"},{"address":"two@example.org","delay_reason":"Mailbox full"}]}
+{"queue_name":"active","arrival_time":1700000010,"recipients":[{"address":"three@example.org"}]}

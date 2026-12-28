@@ -1,0 +1,6 @@
+{
+  "data": {
+    "domain": "server.example.org",
+    "dkim": {"available": true, "enabled": false, "dns": null, "selector": "default"}
+  }
+}
