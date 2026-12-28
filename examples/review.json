@@ -1,0 +1,37 @@
+{
+  "schedule": {
+    "start": "2026-01-01T23:00-03:00", "end": "2026-01-02T03:00-03:00",
+    "limit": 1, "slot_minutes": 30,
+    "jobs": [
+      {"start": "2026-01-01T23:00-03:00", "end": "2026-01-02T00:15-03:00"},
+      {"start": "2026-01-02T03:00Z", "end": "2026-01-02T03:50Z"}
+    ]
+  },
+  "changes": [
+    {"site":"s1","family":"v4","layer":"origin","expected":200,"before":200,"after":200},
+    {"site":"s1","family":"v6","layer":"origin","expected":200,"before":200,"after":"tls_error"},
+    {"site":"s1","family":"v6","layer":"edge","expected":200,"before":200,"after":522},
+    {"site":"s2","family":"v4","layer":"origin","expected":301,"before":503,"after":503}
+  ],
+  "recovery": [
+    {"account":"a1","copy_age_hours":12,"max_age_hours":24,"integrity":"pass","offsite":"pass","restore":"unknown","app":"unknown"},
+    {"account":"a2","copy_age_hours":36,"max_age_hours":24,"integrity":"pass","offsite":"unknown","restore":"pass","app":"fail"}
+  ],
+  "coverage": [
+    {"account":"a1","required":true,"observed":"isolated","age_minutes":30,"max_minutes":60},
+    {"account":"a2","required":true,"observed":"shared","age_minutes":120,"max_minutes":60},
+    {"account":"a3","required":true,"observed":"unknown","age_minutes":null,"max_minutes":60}
+  ],
+  "traffic": [
+    {"process":"p1","account":"a1","peer":"n1","rx":8000,"tx":2000},
+    {"process":"p2","account":"a2","peer":"n2","rx":500,"tx":18000},
+    {"process":"p1","account":"a1","peer":"n2","rx":1000,"tx":400}
+  ],
+  "incidents": [
+    {"signal":"x1","at":"2026-01-02T03:00Z","state":"alert"},
+    {"signal":"x1","at":"2026-01-02T03:05Z","state":"alert"},
+    {"signal":"x1","at":"2026-01-02T03:10Z","state":"clear"},
+    {"signal":"x2","at":"2026-01-02T03:15Z","state":"alert"},
+    {"signal":"x2","at":"2026-01-02T03:20Z","state":"unknown"}
+  ]
+}

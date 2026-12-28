@@ -1,6 +1,18 @@
 # CWP Community Extensions
 
-Cinco verificações independentes para administradores do Control Web Panel. Os comandos usam cópias de dados locais e não alteram o painel. O projeto não tem vínculo oficial com o CWP.
+Ferramentas independentes para administradores do Control Web Panel. Os comandos usam cópias de dados locais e não alteram o painel. O projeto não tem vínculo oficial com o CWP.
+
+## Segunda rodada de contribuições
+
+[Análise das 30 propostas](PROPOSALS.md) · [Guia de operação](REVIEW.md) · [Exemplo fictício](examples/review.json)
+
+Das 30 ideias, 19 seguem como propostas distintas, seis foram incorporadas a outras, três já têm cobertura documentada e duas viraram tarefas de revisão. O relatório local analisa horários, mudanças HTTP, recuperação, isolamento, consumo de rede e incidentes.
+
+```sh
+python3 cwp_review.py examples/review.json --html pt-BR > review-pt.html
+```
+
+Abra o arquivo gerado no navegador. Os alertas do exemplo são intencionais e o comando retorna 1. Os dados são fornecidos pelo operador. O programa não acessa o servidor.
 
 ## Teste rápido
 

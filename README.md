@@ -6,6 +6,12 @@ Independent, read-only command-line checks for administrators of [Control Web Pa
 
 [Português](README.pt-BR.md) · [Regression scenarios and proposals](SCENARIOS.md) · [Developer guide](https://docs.control-webpanel.com/docs/developer)
 
+## Community proposals and working examples
+
+[30 proposals reviewed](PROPOSALS.md) · [Try the operations report](REVIEW.md) · [Synthetic worksheet](examples/review.json)
+
+The second round retains 19 distinct requests, combines six overlaps, identifies three existing features and sets aside two QA reviews. Six new offline checks cover scheduling, HTTP changes, recovery evidence, isolation coverage, traffic rankings and incident history. The static report works in English and Brazilian Portuguese.
+
 ## Try it locally
 
 Use Linux and Python 3.10+ with the standard library. Run as an unprivileged user on trusted copies. No package installation is required.
